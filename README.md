@@ -1,4 +1,4 @@
-# Live-Face-Detection-Attendance-Python-OpenCV-Computer-Vision
+# Live-Face-Detection-Attendance
 This code is to detect Faces and Record their attendance in a CSV file.This can be modified to work with, Static Images, Videos, Mobile/Laptop Cameras, RTSP streams of Security Camera/IoT Devices or Drones etc.
 
 ###### As default, you have to store the person frontal image with his name, this can be integrated with GUI that captures unknown face and ask you to name it something so it can store it with the name to recognize it later.
